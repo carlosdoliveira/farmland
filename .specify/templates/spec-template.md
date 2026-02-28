@@ -75,6 +75,12 @@
 - What happens when [boundary condition]?
 - How does system handle [error scenario]?
 
+### Test Strategy *(mandatory)*
+
+- **Test Levels**: [Define required unit/integration/scene-level automated tests]
+- **Determinism Plan**: [Define fixed seeds, controlled timing, or mocks for nondeterministic behavior]
+- **Regression Coverage**: [List known bug paths that must be protected by tests]
+
 ## Requirements *(mandatory)*
 
 <!--
@@ -89,11 +95,21 @@
 - **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-006**: Changed scripts/scenes MUST remain self-documenting (clear naming,
+  typed data where practical, and concise doc comments for non-obvious behavior).
+- **FR-007**: Feature design MUST reuse shared components/resources/contracts when
+  possible and MUST document any intentional duplication.
 
 *Example of marking unclear requirements:*
 
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
 - **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+
+## Documentation Impact *(mandatory)*
+
+- **Code Docs Updated**: [List scripts/scenes where comments, naming, or public contract docs are updated]
+- **Developer Notes Updated**: [Link any updated development notes or quickstart guidance, if applicable]
+- **Toil Reduction Notes**: [Explain how this feature reduces manual repetitive work]
 
 ### Key Entities *(include if feature involves data)*
 
